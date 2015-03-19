@@ -19,3 +19,5 @@ Haus - Einhver haus á vefsíðuna t.d. mynd eða logo.
 Efnisyfirlit - lárétt responsive efnisyfirlit - Forsíða - Um Query - dagskrá
 
 Einnig þarf vefsíðan að vera með fót þar stendur nafn hljómsveitarinnar, meðlimir hennar og tölvupóstur og símanúmer hvers og eins meðlimis. Segjum að meðliminir séu 4, Saxafónleikari, rafmagnsgítarleikari, trommari og söngvari. T.d.: Saxafónleikari : Jón Jónsson - 845-7799 og svo fyrir neðan kemur rafmagnsgítarleikar : Hörður Hafsteins - 777-8889 eða eitthvað þannig.
+
+Mynd í haus - um hljómsveitina - hvar viðburðurinn er haldinn
